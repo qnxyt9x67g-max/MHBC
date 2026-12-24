@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="en" style="background: #0a1628">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#0a1628" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="MHBC" />
+    <title>Maxwell Hill Baptist Church</title>
+    <link rel="manifest" href="manifest.json" />
+    <link
+      rel="apple-touch-icon"
+      href="https://maxwellhillbaptistchurch.com/wp-content/uploads/2024/10/MaxwellHill-Baptist-Favicon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://maxwellhillbaptistchurch.com/wp-content/uploads/2024/10/MaxwellHill-Baptist-Favicon.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="header-logo">
+          <div class="logo-cross-svg">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="2" width="4" height="20" rx="1" fill="#c9a84c" />
+              <rect x="3" y="8" width="18" height="4" rx="1" fill="#c9a84c" />
+            </svg>
+          </div>
+          <div class="header-titles">
+            <span class="header-title">Maxwell Hill</span>
+            <span class="header-sub">Baptist Church</span>
+          </div>
+        </div>
+        <div class="header-live-badge" id="liveBadge" style="display: none"><span class="live-dot"></span> LIVE</div>
+      </div>
+    </header>
+
+    <!-- PAGES -->
+    <div class="page-wrapper">
+      <!-- HOME PAGE -->
+      <div class="page active" id="page-home">
+        <div class="hero-card">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <div class="hero-church-name">Maxwell Hill Baptist Church</div>
+            <div class="hero-divider"></div>
+            <p class="hero-tagline">Diligent in the Word</p>
+            <p class="hero-tagline">Determined in Our Walk</p>
+            <p class="hero-tagline">Delighted in Our Worship</p>
+          </div>
+        </div>
+
+        <div class="section-label">SERVICE TIMES</div>
+        <div class="card-row">
+          <div class="info-card">
+            <div class="info-icon">☀️</div>
+            <div class="info-text">
+              <div class="info-title">Sunday Morning</div>
+              <div class="info-sub">Worship Service · 9:30 AM</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🌙</div>
+            <div class="info-text">
+              <div class="info-title">Wednesday Evening</div>
+              <div class="info-sub">Midweek Service · 7:00 PM</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-label">QUICK ACCESS</div>
+        <div class="quick-grid">
+          <button class="quick-btn" data-action="watch">
+            <span class="quick-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="23" height="23">
+                <defs>
+                  <linearGradient id="watchBtnGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#E2E8F0" />
+                    <stop offset="15%" stop-color="#91A4BC" />
+                    <stop offset="45%" stop-color="#5A7392" />
+                    <stop offset="100%" stop-color="#3B5270" />
+                  </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="100" height="100" rx="22" ry="22" fill="url(#watchBtnGradient)" />
+                <polygon
+                  points="40,30 40,70 75,50"
+                  fill="#FFFFFF"
+                  stroke="#FFFFFF"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span>Watch &amp; Listen</span>
+          </button>
+
+          <button
+            class="quick-btn"
+            data-url="https://calendar.google.com/calendar/embed?src=4cbd842d4c467f3aad7b48abdc472456159a3269feea9ddefea0cb6453409ed7%40group.calendar.google.com&ctz=America%2FNew_York"
+          >
+            <span class="quick-icon">📅</span>
+            <span>Calendar</span>
+          </button>
+
+          <button class="quick-btn" data-action="give">
+            <span class="quick-icon">🤝</span>
+            <span>Give</span>
+          </button>
+
+          <button class="quick-btn" data-url="https://maxwellhillbaptistchurch.com/bulletins/">
+            <span class="quick-icon">📋</span>
+            <span>Bulletins</span>
+          </button>
+
+          <button class="quick-btn" data-action="directory">
+            <span class="quick-icon">👥</span>
+            <span>Church Directory</span>
+          </button>
+
+          <button class="quick-btn" data-action="ask">
+            <span class="quick-icon">🤖</span>
+            <span>Ask &ldquo;Ken&rdquo;</span>
+          </button>
+        </div>
+
+        <div class="section-label">INSTALL THIS APP</div>
+        <div class="install-card">
+          <div class="install-qr" id="appQR"></div>
+          <div class="install-info">
+            <div class="install-heading">Add This App</div>
+            <div class="install-row">
+              📱 <strong>iPhone:</strong> Tap "Share", then "View More", then "Add to Home Screen"
+            </div>
+            <div class="install-row">🤖 <strong>Android:</strong> Tap the 3 dots then "Add to Home Screen"</div>
+            <div class="install-row">💻 <strong>Mac (Safari):</strong> Click "File" then "Add to Dock"</div>
+            <div class="install-row">💻 <strong>Mac (Chrome):</strong> Click the install icon in the address bar</div>
+            <div class="install-row">
+              🖥️ <strong>PC (Chrome/Edge):</strong> Click the install icon in the address bar or menu then "Install App"
+            </div>
+            <a class="install-link" href="https://app.maxwellhillbaptistchurch.com/" target="_blank"
+              >https://app.maxwellhillbaptistchurch.com/</a
+            >
+          </div>
+        </div>
+
+        <div class="section-label">LOCATION</div>
+        <div class="location-card" id="location-card">
+          <div class="location-pin">📍</div>
+          <div class="location-text">
+            <div class="location-title">301 Teel Road</div>
+            <div class="location-sub">Beckley, WV 25801</div>
+            <a class="location-phone" href="tel:3042530366">📞 304-253-0366</a>
+          </div>
+          <div class="location-arrow">›</div>
+        </div>
+
+        <div class="footer-note">© Maxwell Hill Baptist Church · Beckley, WV</div>
+      </div>
+
+      <!-- PRAYER REQUESTS PAGE -->
+      <div class="page" id="page-prayer">
+        <div class="page-title-bar"><h2 class="page-title">Prayer Requests</h2></div>
+        <div class="section-label">SEND A PRAYER REQUEST</div>
+        <div class="link-list">
+          <div class="link-row" style="pointer-events: none; opacity: 0.7">
+            <span class="link-icon">🙏</span>
+            <span class="link-label" style="font-size: 13px; color: var(--text-dim)"
+              >To submit an announcement or prayer request to be shared with the congregation via the church-wide email
+              list, contact Dianna Griffith:</span
+            >
+          </div>
+          <a class="link-row" href="tel:3045737827">
+            <span class="link-icon">📞</span>
+            <span class="link-label">Call or Text · (304) 573-7827</span>
+            <span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="mailto:hdgriffith08@gmail.com">
+            <span class="link-icon">✉️</span>
+            <span class="link-label">hdgriffith08@gmail.com</span>
+            <span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="mailto:communicationmhbc@yahoo.com">
+            <span class="link-icon">✉️</span>
+            <span class="link-label">communicationmhbc@yahoo.com</span>
+            <span class="link-arrow">›</span>
+          </a>
+        </div>
+        <div class="section-label">SIGN UP TO RECEIVE PRAYER REQUESTS</div>
+        <div class="link-list">
+          <div class="link-row" style="pointer-events: none; opacity: 0.7">
+            <span class="link-icon">📋</span>
+            <span class="link-label" style="font-size: 13px; color: var(--text-dim)"
+              >To receive church-wide announcements and prayer requests by email, contact Dianna Griffith in person or
+              through any of the options above and provide your email address to be added to our mailing list.</span
+            >
+          </div>
+        </div>
+        <div class="footer-note">© Maxwell Hill Baptist Church · Beckley, WV</div>
+      </div>
+
+      <!-- WATCH PAGE -->
+      <div class="page" id="page-watch">
+        <div class="page-title-bar"><h2 class="page-title">Watch &amp; Listen</h2></div>
+        <div class="section-label">YOUTUBE CHANNEL</div>
+        <div class="yt-launch-card" id="yt-launch" style="background: #1a0a0a; border-color: rgba(211, 47, 47, 0.4)">
+          <div class="yt-launch-icon">
+            <img class="brand-icon brand-icon-yt" src="yt_icon_red_digital.png" alt="YouTube" />
+          </div>
+          <div class="yt-launch-text">
+            <div class="yt-launch-title">Maxwell Hill Baptist Church</div>
+            <div class="yt-launch-sub">Tap to open our YouTube Channel</div>
+          </div>
+          <div class="yt-launch-arrow">›</div>
+        </div>
+        <div class="section-label">FACEBOOK PAGE</div>
+        <div
+          class="yt-launch-card"
+          id="fb-launch"
+          style="border-color: rgba(24, 119, 242, 0.4); background: #0a0a1a"
+          onclick="window.open('https://www.facebook.com/MaxwellHillChurch/', '_blank')"
+        >
+          <div class="yt-launch-icon">
+            <img class="brand-icon" src="Facebook_Logo_Primary.png" alt="Facebook" />
+          </div>
+          <div class="yt-launch-text">
+            <div class="yt-launch-title">Maxwell Hill Baptist Church</div>
+            <div class="yt-launch-sub">Tap to open our Facebook Page</div>
+          </div>
+          <div class="yt-launch-arrow">›</div>
+        </div>
+        <div class="section-label">LISTEN TO OUR PODCASTS</div>
+        <p class="listen-intro">
+          Listen while you drive! Tap your preferred app below, then follow both the Sunday podcast and the Wednesday
+          podcast to browse them from your car's display. Control hands-free with Apple CarPlay or Android Auto, or just
+          say
+          <strong>"Hey&nbsp;Siri / Hey&nbsp;Google / Alexa, play Maxwell Hill Baptist Church on Spotify"</strong> (or
+          whichever app you use).
+        </p>
+        <div class="podcast-card-list">
+          <div
+            class="yt-launch-card podcast-launch-card"
+            data-podcast="spotify"
+            style="border-color: rgba(30, 215, 96, 0.4); background: #000000"
+          >
+            <div class="yt-launch-icon">
+              <img class="brand-icon" src="Spotify_Primary_Logo_RGB_Green.png" alt="Spotify" />
+            </div>
+            <div class="yt-launch-text">
+              <div class="yt-launch-title">Spotify</div>
+              <div class="yt-launch-sub">
+                Tap to choose Sunday Sermons or Wednesday Evening Services (install the Spotify app if prompted), then
+                tap <strong>Follow</strong>.
+              </div>
+            </div>
+            <div class="yt-launch-arrow">›</div>
+          </div>
+
+          <div
+            class="yt-launch-card podcast-launch-card"
+            data-podcast="amazon"
+            style="border-color: rgba(37, 209, 218, 0.4); background: #0a1a1b"
+          >
+            <div class="yt-launch-icon">
+              <img class="brand-icon" src="Amazon_Music_Icon.png" alt="Amazon Music" />
+            </div>
+            <div class="yt-launch-text">
+              <div class="yt-launch-title">Amazon Music</div>
+              <div class="yt-launch-sub">
+                Tap to choose Sunday Sermons or Wednesday Evening Services (install the Amazon Music app if prompted),
+                then tap <strong>Follow</strong>.
+              </div>
+            </div>
+            <div class="yt-launch-arrow">›</div>
+          </div>
+
+          <div
+            class="yt-launch-card podcast-direct-card"
+            data-podcast="apple"
+            style="border-color: rgba(153, 51, 204, 0.4); background: #140a1f"
+          >
+            <div class="yt-launch-icon">
+              <img class="brand-icon" src="Apple_Podcasts_Icon.png" alt="Apple Podcasts" />
+            </div>
+            <div class="yt-launch-text">
+              <div class="yt-launch-title">Apple Podcasts</div>
+              <div class="yt-launch-sub">
+                Tap to open our Apple Podcasts page (install the Podcasts app if prompted), then tap
+                <strong>Follow</strong> on both Sunday Sermons and Wednesday Evening Services.
+              </div>
+            </div>
+            <div class="yt-launch-arrow">›</div>
+          </div>
+
+          <div
+            class="yt-launch-card podcast-launch-card"
+            data-podcast="iheart"
+            style="border-color: rgba(198, 0, 43, 0.4); background: #1a0a0d"
+          >
+            <div class="yt-launch-icon">
+              <img class="brand-icon" src="iHeartRadio_App_Icon.png" alt="iHeartRadio" />
+            </div>
+            <div class="yt-launch-text">
+              <div class="yt-launch-title">iHeartRadio</div>
+              <div class="yt-launch-sub">
+                Tap to choose Sunday Sermons or Wednesday Evening Services (install the iHeartRadio app if prompted),
+                then tap <strong>Follow</strong>.
+              </div>
+            </div>
+            <div class="yt-launch-arrow">›</div>
+          </div>
+
+          <div
+            class="yt-launch-card podcast-launch-card"
+            data-podcast="tunein"
+            style="border-color: rgba(20, 216, 204, 0.4); background: #090c1c"
+          >
+            <div class="yt-launch-icon">
+              <img class="brand-icon" src="AppTile_TuneIn_1X1.png" alt="TuneIn" />
+            </div>
+            <div class="yt-launch-text">
+              <div class="yt-launch-title">TuneIn</div>
+              <div class="yt-launch-sub">
+                Tap to choose Sunday Sermons or Wednesday Evening Services (install the TuneIn app if prompted), then
+                tap <strong>Favorite</strong>.
+              </div>
+            </div>
+            <div class="yt-launch-arrow">›</div>
+          </div>
+
+          <div
+            class="yt-launch-card podcast-direct-card ytm-card"
+            data-podcast="ytmusic"
+            style="border-color: rgba(255, 255, 255, 0.15); background: #000000"
+          >
+            <div class="yt-launch-text">
+              <img
+                class="ytm-badge"
+                src="ListenonYouTubeMusic-black-3xPNG.png"
+                width="193"
+                height="52"
+                alt="Listen on YouTube Music"
+              />
+              <div class="yt-launch-sub">
+                Tap to open our YouTube Music channel (install the app if prompted), then tap
+                <strong>"Save to Library"</strong> inside our Sunday and Wednesday podcasts.
+              </div>
+            </div>
+            <div class="yt-launch-arrow">›</div>
+          </div>
+        </div>
+        <div class="footer-note">© Maxwell Hill Baptist Church · Beckley, WV</div>
+      </div>
+
+      <!-- BIBLE PAGE -->
+      <div class="page" id="page-bible">
+        <div class="page-title-bar"><h2 class="page-title">Read the Bible</h2></div>
+        <div class="section-label">TRANSLATION</div>
+        <div class="pill-row">
+          <button class="pill active" data-trans="59" data-code="ESV">ESV</button>
+          <button class="pill" data-trans="2692" data-code="NASB">NASB</button>
+          <button class="pill" data-trans="1" data-code="KJV">KJV</button>
+          <button class="pill" data-trans="111" data-code="NIV">NIV</button>
+        </div>
+        <div class="section-label">BOOK &amp; CHAPTER</div>
+        <div class="bible-selects">
+          <select id="bibleBook" class="bible-select">
+            <option value="GEN">Genesis</option>
+            <option value="EXO">Exodus</option>
+            <option value="LEV">Leviticus</option>
+            <option value="NUM">Numbers</option>
+            <option value="DEU">Deuteronomy</option>
+            <option value="JOS">Joshua</option>
+            <option value="JDG">Judges</option>
+            <option value="RUT">Ruth</option>
+            <option value="1SA">1 Samuel</option>
+            <option value="2SA">2 Samuel</option>
+            <option value="1KI">1 Kings</option>
+            <option value="2KI">2 Kings</option>
+            <option value="1CH">1 Chronicles</option>
+            <option value="2CH">2 Chronicles</option>
+            <option value="EZR">Ezra</option>
+            <option value="NEH">Nehemiah</option>
+            <option value="EST">Esther</option>
+            <option value="JOB">Job</option>
+            <option value="PSA">Psalms</option>
+            <option value="PRO">Proverbs</option>
+            <option value="ECC">Ecclesiastes</option>
+            <option value="SNG">Song of Solomon</option>
+            <option value="ISA">Isaiah</option>
+            <option value="JER">Jeremiah</option>
+            <option value="LAM">Lamentations</option>
+            <option value="EZK">Ezekiel</option>
+            <option value="DAN">Daniel</option>
+            <option value="HOS">Hosea</option>
+            <option value="JOL">Joel</option>
+            <option value="AMO">Amos</option>
+            <option value="OBA">Obadiah</option>
+            <option value="JON">Jonah</option>
+            <option value="MIC">Micah</option>
+            <option value="NAM">Nahum</option>
+            <option value="HAB">Habakkuk</option>
+            <option value="ZEP">Zephaniah</option>
+            <option value="HAG">Haggai</option>
+            <option value="ZEC">Zechariah</option>
+            <option value="MAL">Malachi</option>
+            <option value="MAT">Matthew</option>
+            <option value="MRK">Mark</option>
+            <option value="LUK">Luke</option>
+            <option value="JHN" selected>John</option>
+            <option value="ACT">Acts</option>
+            <option value="ROM">Romans</option>
+            <option value="1CO">1 Corinthians</option>
+            <option value="2CO">2 Corinthians</option>
+            <option value="GAL">Galatians</option>
+            <option value="EPH">Ephesians</option>
+            <option value="PHP">Philippians</option>
+            <option value="COL">Colossians</option>
+            <option value="1TH">1 Thessalonians</option>
+            <option value="2TH">2 Thessalonians</option>
+            <option value="1TI">1 Timothy</option>
+            <option value="2TI">2 Timothy</option>
+            <option value="TIT">Titus</option>
+            <option value="PHM">Philemon</option>
+            <option value="HEB">Hebrews</option>
+            <option value="JAS">James</option>
+            <option value="1PE">1 Peter</option>
+            <option value="2PE">2 Peter</option>
+            <option value="1JN">1 John</option>
+            <option value="2JN">2 John</option>
+            <option value="3JN">3 John</option>
+            <option value="JUD">Jude</option>
+            <option value="REV">Revelation</option>
+          </select>
+          <select id="bibleChapter" class="bible-select"></select>
+        </div>
+        <button class="open-bible-btn" id="openBibleBtn">Open in Bible.com →</button>
+        <div class="footer-note">© Maxwell Hill Baptist Church · Beckley, WV</div>
+      </div>
+
+      <!-- GIVE PAGE -->
+      <div class="page" id="page-give">
+        <div class="page-title-bar"><h2 class="page-title">Give</h2></div>
+        <div class="give-hero">
+          <div class="give-scripture">
+            "Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion,
+            for God loves a cheerful giver."
+          </div>
+          <div class="give-ref">— 2 Corinthians 9:7 (NIV)</div>
+        </div>
+        <div class="section-label">ONLINE GIVING</div>
+        <a
+          class="give-btn-main"
+          href="https://give.tithe.ly/?formId=f0356db3-ffa6-4cb7-9dde-2e9e6fc508ff&usedQrCode=true"
+          target="_blank"
+          >Give Online Now</a
+        >
+        <div class="give-note">You'll be taken to our secure giving portal powered by Tithe.ly.</div>
+        <div class="section-label">GIVE IN PERSON</div>
+        <div class="info-card" style="margin: 0 14px">
+          <div
+            class="info-icon"
+            style="
+              background: rgba(201, 168, 76, 0.15);
+              border-radius: 8px;
+              width: 36px;
+              height: 36px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+          >
+            🏛️
+          </div>
+          <div class="info-text">
+            <div class="info-title">Church Sanctuary</div>
+            <div class="info-sub">
+              While no formal offering is collected during the service, offering plates are available on the table near
+              the back of the auditorium on Sunday mornings. Additionally, two offering boxes are mounted on the rear
+              walls just inside the entrance, available anytime the church is open. Envelopes are available by request
+              through the office.
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-note">© Maxwell Hill Baptist Church · Beckley, WV</div>
+      </div>
+
+      <!-- CARE GROUPS PAGE -->
+      <div class="page" id="page-care">
+        <div class="page-title-bar"><h2 class="page-title" id="cg-main-title">C.A.R.E. Groups</h2></div>
+
+        <!-- SCREEN 1: GROUP SELECTION -->
+        <div id="cg-select-screen">
+          <div class="section-label">SELECT YOUR GROUP</div>
+          <div class="cg-group-list">
+            <button class="cg-group-btn" data-group="c101" data-name="C101">
+              <span class="cg-group-icon">🏫</span>
+              <span class="cg-group-name">C101</span>
+              <span class="cg-arrow">›</span>
+            </button>
+            <button class="cg-group-btn" data-group="narthex" data-name="Narthex">
+              <span class="cg-group-icon">⛪</span>
+              <span class="cg-group-name">Narthex</span>
+              <span class="cg-arrow">›</span>
+            </button>
+            <button class="cg-group-btn" data-group="fellowship1" data-name="Fellowship Hall 1st Floor">
+              <span class="cg-group-icon">🏠</span>
+              <span class="cg-group-name">Fellowship Hall 1st Floor</span>
+              <span class="cg-arrow">›</span>
+            </button>
+            <button class="cg-group-btn" data-group="fellowship2" data-name="Fellowship Hall 2nd Floor">
+              <span class="cg-group-icon">🏠</span>
+              <span class="cg-group-name">Fellowship Hall 2nd Floor</span>
+              <span class="cg-arrow">›</span>
+            </button>
+            <button class="cg-group-btn" data-group="musicroom" data-name="Music Room">
+              <span class="cg-group-icon">🎵</span>
+              <span class="cg-group-name">Music Room</span>
+              <span class="cg-arrow">›</span>
+            </button>
+          </div>
+          <div class="cg-info-note">Tap a group to open its private Facebook group.</div>
+        </div>
+
+        <!-- SCREEN 2: ROOM DETAIL -->
+        <div id="cg-room-screen" style="display: none">
+          <div class="cg-login-header">
+            <button class="cg-back-btn" id="cg-back-to-select">← Back</button>
+            <div class="cg-login-title" id="cg-room-title">C101</div>
+          </div>
+
+          <div class="section-label">FACEBOOK GROUP</div>
+          <div
+            class="yt-launch-card"
+            id="cg-room-fb-launch"
+            style="border-color: rgba(24, 119, 242, 0.4); background: #0a0a1a"
+          >
+            <div class="yt-launch-icon">
+              <img class="brand-icon" src="Facebook_Logo_Primary.png" alt="Facebook" />
+            </div>
+            <div class="yt-launch-text">
+              <div class="yt-launch-title" id="cg-room-fb-title">C101</div>
+              <div class="yt-launch-sub" id="cg-room-fb-sub">Tap to open C101's Private Facebook Group</div>
+            </div>
+            <div class="yt-launch-arrow">›</div>
+          </div>
+
+          <div class="section-label">PRAISES &amp; PRAYER REQUESTS</div>
+          <div
+            class="yt-launch-card"
+            id="cg-room-prayer-launch"
+            style="border-color: rgba(201, 168, 76, 0.4); background: #0a0a1a"
+          >
+            <div class="yt-launch-icon" style="font-size: 32px">🙏</div>
+            <div class="yt-launch-text">
+              <div class="yt-launch-title">Praises &amp; Prayer Requests</div>
+              <div class="yt-launch-sub">Tap to open this group's list</div>
+            </div>
+            <div class="yt-launch-arrow">›</div>
+          </div>
+
+          <div class="footer-note">© Maxwell Hill Baptist Church · Beckley, WV</div>
+        </div>
+      </div>
+
+      <!-- ASK "KEN" PAGE (Pastor Ken 'Killen'ator) -->
+      <div class="page" id="page-ask">
+        <div class="page-title-bar"><h2 class="page-title">Ask &ldquo;Ken&rdquo;</h2></div>
+        <div class="askken-intro">
+          <div class="askken-intro-title">Pastor Ken &lsquo;Killen&rsquo;ator</div>
+          <p>
+            Maxwell Hill Baptist Church&rsquo;s AI pastoral assistant. Half Ken, half machine. Ask it any question, and
+            the &lsquo;Killen&rsquo;ator will quickly search the last 6+ years of Pastor Ken&rsquo;s sermons and bring
+            you Scripture from the Bible to go with your answer.
+          </p>
+          <p class="askken-warn">
+            AI makes mistakes. Double-check important information, or ask the real Pastor Ken. Please don&rsquo;t share
+            private details here.
+          </p>
+        </div>
+        <div id="askken-chips" class="askken-chips"></div>
+        <div id="askken-log" class="askken-log"></div>
+        <button id="askken-clear" class="askken-clear" type="button" style="display: none">Start a new chat</button>
+        <div class="askken-inputbar">
+          <textarea
+            id="askken-input"
+            rows="2"
+            maxlength="500"
+            placeholder="What has Pastor Ken taught about&hellip;"
+          ></textarea>
+          <button id="askken-send" type="button">Ask</button>
+        </div>
+      </div>
+
+      <!-- MORE PAGE -->
+      <div class="page" id="page-more">
+        <div class="page-title-bar"><h2 class="page-title">About &amp; More</h2></div>
+        <div class="section-label">ABOUT THE CHURCH</div>
+        <div class="link-list">
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com" target="_blank">
+            <span class="link-icon gold">🌐</span><span class="link-label">Church Website</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/about/" target="_blank">
+            <span class="link-icon gold">🏛️</span><span class="link-label">About Us</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/our-story/" target="_blank">
+            <span class="link-icon gold">📜</span><span class="link-label">Our Story</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/our-staff/" target="_blank">
+            <span class="link-icon gold">👤</span><span class="link-label">Our Staff</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/announcements/" target="_blank">
+            <span class="link-icon gold">📢</span><span class="link-label">Announcements</span
+            ><span class="link-arrow">›</span>
+          </a>
+        </div>
+        <div class="section-label">OUR BELIEFS</div>
+        <div class="link-list">
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/what-kind-of-church-are-we/" target="_blank">
+            <span class="link-icon gold">✝︎</span><span class="link-label">What Kind of Church Are We?</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/statement-of-faith/" target="_blank">
+            <span class="link-icon gold">📖</span><span class="link-label">Statement of Faith</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/marriage/" target="_blank">
+            <span class="link-icon gold">💍</span><span class="link-label">Our Position on Marriage</span
+            ><span class="link-arrow">›</span>
+          </a>
+        </div>
+        <div class="section-label">MINISTRIES</div>
+        <div class="link-list">
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/mens-ministry/" target="_blank">
+            <span class="link-icon gold">👨</span><span class="link-label">Men's Ministry</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/womens-ministry/" target="_blank">
+            <span class="link-icon gold">👩</span><span class="link-label">Women's Ministry</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/silver-saints-ministry/" target="_blank">
+            <span class="link-icon gold">⭐</span><span class="link-label">Silver Saints Ministry</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/c-a-r-e-groups/" target="_blank">
+            <span class="link-icon gold">🤝</span><span class="link-label">C.A.R.E. Groups Info</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/nursery/" target="_blank">
+            <span class="link-icon gold">🍼</span><span class="link-label">Nursery</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/toddlers/" target="_blank">
+            <span class="link-icon gold">👶</span><span class="link-label">Toddlers</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/elementary/" target="_blank">
+            <span class="link-icon gold">🎒</span><span class="link-label">Elementary</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/trac/" target="_blank">
+            <span class="link-icon gold">🎓</span><span class="link-label">TRAC Youth Ministry</span
+            ><span class="link-arrow">›</span>
+          </a>
+        </div>
+        <div class="section-label">RESOURCES</div>
+        <div class="link-list">
+          <a class="link-row" href="https://maxwellhillbaptistchurch.com/bulletins/" target="_blank">
+            <span class="link-icon gold">📋</span><span class="link-label">Bulletins</span
+            ><span class="link-arrow">›</span>
+          </a>
+          <a
+            class="link-row"
+            href="https://calendar.google.com/calendar/embed?src=4cbd842d4c467f3aad7b48abdc472456159a3269feea9ddefea0cb6453409ed7%40group.calendar.google.com&ctz=America%2FNew_York"
+            target="_blank"
+          >
+            <span class="link-icon gold">📅</span>
+            <span class="link-label">Church Calendar</span>
+            <span class="link-arrow">›</span>
+          </a>
+        </div>
+        <div class="section-label">CONTACT</div>
+        <div class="contact-card">
+          <div class="contact-row">
+            <a href="https://www.google.com/maps/search/?api=1&query=301+Teel+Road+Beckley+WV+25801" target="_blank"
+              >📍 301 Teel Road, Beckley, WV 25801</a
+            >
+          </div>
+          <div class="contact-row"><a href="tel:3042530366">📞 304-253-0366</a></div>
+          <a
+            class="contact-directions-btn"
+            href="https://www.google.com/maps/search/?api=1&query=301+Teel+Road+Beckley+WV+25801"
+            target="_blank"
+            >Get Directions</a
+          >
+        </div>
+        <div class="footer-note">© Maxwell Hill Baptist Church · Beckley, WV<br />Built with ♥ for the MHBC family</div>
+      </div>
+    </div>
+    <!-- end page-wrapper -->
+
+    <!-- BOTTOM NAV -->
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-page="home">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Home</span>
+      </button>
+      <button class="nav-btn" data-page="prayer">
+        <span class="nav-icon">🙏</span>
+        <span class="nav-label-stacked"><span>Prayer</span><span>Requests</span></span>
+      </button>
+      <button class="nav-btn" data-page="bible">
+        <span class="nav-icon">📖</span>
+        <span class="nav-label">Bible</span>
+      </button>
+      <button class="nav-btn" data-page="care">
+        <span class="nav-icon">💬</span>
+        <span class="nav-label-stacked"><span>C.A.R.E.</span><span>Groups</span></span>
+      </button>
+      <button class="nav-btn" data-page="more">
+        <span class="nav-icon">☰</span>
+        <span class="nav-label">More</span>
+      </button>
+    </nav>
+
+    <!-- PODCAST PICKER (Spotify / Amazon Music / iHeartRadio / TuneIn — each has separate Sunday/Wednesday links) -->
+    <div class="picker-overlay" id="podcast-picker-overlay">
+      <div class="picker-sheet">
+        <div class="picker-sheet-header">
+          <span class="picker-sheet-title">Listen on <span id="podcast-picker-title">Spotify</span></span>
+          <button class="picker-close-btn" id="podcast-picker-close" aria-label="Close">✕</button>
+        </div>
+        <button class="picker-option" data-show="sunday">
+          <span class="picker-option-label">Sunday Sermons</span>
+          <span class="cg-arrow">›</span>
+        </button>
+        <button class="picker-option" data-show="wednesday">
+          <span class="picker-option-label">Wednesday Evening Services</span>
+          <span class="cg-arrow">›</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- HIDDEN ADMIN PANEL -->
+    <div class="picker-overlay admin-overlay" id="admin-overlay">
+      <form class="picker-sheet admin-sheet" id="admin-form">
+        <div class="picker-sheet-header">
+          <span class="picker-sheet-title">Live service controls</span>
+          <button type="button" class="picker-close-btn" id="admin-close" aria-label="Close">✕</button>
+        </div>
+        <label class="admin-row">
+          <span><span id="admin-cancel-label">Cancel next service</span><small>Only this one. The one after is automatic.</small></span>
+          <input type="checkbox" role="switch" id="admin-cancel" />
+        </label>
+        <label class="admin-row">
+          <span>Unscheduled live service now<small id="admin-until">Turns off by itself after 3 hours</small></span>
+          <input type="checkbox" role="switch" id="admin-unscheduled" />
+        </label>
+        <input type="password" class="admin-pin" id="admin-pin" placeholder="PIN" aria-label="PIN" autocomplete="current-password" />
+        <button type="submit" class="admin-save" id="admin-save">Save for everyone</button>
+        <p class="admin-msg" id="admin-msg" role="status"></p>
+      </form>
+    </div>
+
+    <div class="toast" id="app-toast"></div>
+    <script async src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
